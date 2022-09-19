@@ -1,1 +1,1 @@
-Welcome to the beginners_practices wiki!
+[basics practices](https://github.com/msabry2022/beginners_practices.wiki.git)
