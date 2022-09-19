@@ -1,7 +1,9 @@
 # Basic Practices
 (Continous Updating)
 
-1. ### Code to ask a user to enter a number and decide whether the number is even or odd with function
+I started to learn to program. I began with CS50 Course based on python. I'm very motivated and I feel it's exciting. I'm practicing by writing code 4 days a week. I liked to share it with continuous updating : Answer code included in a file.
+
+1. ### Code to ask a user to enter a number and decide whether the number is even or odd with the function
 1. ### Code to get the power of the number like 3²
 2. ### Code to ask a user to enter two numbers, get the total with US format like 1,000
 3. ### Code asks a user of a country and gives you a currency using match 
@@ -14,7 +16,7 @@
 10. ### Code to Extract 1st name from 3 names
 11. ### Code to enter 2 numbers & compare by (greater, smaller, equal) by if statement
 12. ### Code decides the grades of students depending on the score 
-13. ### (Grades are : A,B,C,D)
+(Grades are : A,B,C,D)
 14. ### Code asks a user 2 numbers and compares it (is it equal or not) if it’s not equal it gives you the total of it
 
 
