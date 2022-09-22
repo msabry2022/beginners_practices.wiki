@@ -16,3 +16,19 @@
     main()`
 
 ***
+## Q2
+
+**Code to get the power of the number like 3²**
+
+***
+    `def main():
+        def square(n):
+            return pow(n,2)
+
+        X=int(input("what is x? : "))
+        print("X squared is" , square(X))
+
+     main()`
+
+***
+
