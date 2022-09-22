@@ -1,4 +1,4 @@
-# Model Answer - Beginners Practices
+
 
 ## Q1
 
