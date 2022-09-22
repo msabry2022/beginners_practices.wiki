@@ -17,7 +17,7 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 11. ### Code to enter 2 numbers & compare by (greater, smaller, equal) by if statement
 12. ### Code decides the grades of students depending on the score 
 (Grades are : A,B,C,D)
-### 14.Code asks a user 2 numbers and compares it (is it equal or not) if it’s not equal it gives you the total of it
+14.### Code asks a user 2 numbers and compares it (is it equal or not) if it’s not equal it gives you the total of it
 
 
 
