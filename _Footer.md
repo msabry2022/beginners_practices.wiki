@@ -1,2 +1,2 @@
 
-[Home](https://github.com/msabry2022) | [Basic Practices](https://github.com/msabry2022/beginners_practices/wiki)
+[Home](https://github.com/msabry2022) | [PYTHON Practices](https://github.com/msabry2022/beginners_practices/wiki)  |  [Basics Practice](https://github.com/msabry2022/beginners_practices/wiki/Basics-Practices)
