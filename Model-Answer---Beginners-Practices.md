@@ -44,3 +44,23 @@
      print(f"the result is {Z:,}")`
 
 ***
+## Q4
+**Code asks a user of a country and gives you a currency using match**
+
+***
+
+    `country=input("what is country? : ")
+     match country:
+        case "Egypt" | "egypt" | "Misr" | "misr":
+            print("egyptian pound - LE")
+
+        case "UK" | "uk" | "united kingdom" | "england":
+            print("sterlin pound")
+
+        case "United States" | "united states" | "USA" | "usa" | "America":
+            print("US Dollar")
+
+        case _:
+            print("unknown country")`
+
+***
