@@ -6,14 +6,14 @@
 
 ***
     `def main():
-    def is_even(n):
-       return True if n%2==0 else False
-    X=int(input("what is x? : "))
-    if is_even(X):
-        print("number is even")
-    else:
-        print("number is odd")
-    main()`
+        def is_even(n):
+           return True if n%2==0 else False
+        X=int(input("what is x? : "))
+        if is_even(X):
+            print("number is even")
+        else:
+            print("number is odd")
+      main()`
 
 ***
 ## Q2
@@ -31,4 +31,16 @@
      main()`
 
 ***
+## Q3
+**Code to ask a user to enter two numbers, get the total with US format like 1,000**
 
+***
+
+    `X=int(input("what is x : "))
+     Y=int(input("what is y: "))
+
+     Z=X+Y
+
+     print(f"the result is {Z:,}")`
+
+***
