@@ -119,3 +119,23 @@
           print(card)
 
 ***
+## Q9:
+**Imagine you have 200 people and want 10 people to win. Write a code to select a random number **
+**from a range of numbers each time you run a program**
+
+***
+      import random
+      paper=random.randint(1,200)
+      print(paper)
+
+***
+## Q10:
+**Code print multiple strings in one line with (end)**
+      FName = input("enter your first name ").strip().title()
+      LName = input("enter your last name ").strip().title()
+
+      print("your full name is " , end=(" "))
+      print(FName , end=(" "))
+      print(LName)
+
+***
