@@ -5,9 +5,17 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 ***
 
 1. ### Code to ask a user to enter a number and decide whether the number is even or odd with the function
+[Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q1)
+
 2. ### Code to get the power of the number like 3²
+[Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q2)
+
 3. ### Code to ask a user to enter two numbers (800,900), get the total with US format like 1,000
+[Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q3)
+
 4. ### Code asks a user of a country and gives you a currency using match 
+[Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q4)
+
 5. ### Code get (name, gender, work) of 3 persons using a dictionary
 6. ### Code asks a user to enter a number only and handle a user error with a function
 7. ### Imagine you flip a coin & write a Code to get king or text randomly
