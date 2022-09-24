@@ -131,9 +131,10 @@
 ***
 ## Q10:
 **Code print multiple strings in one line with (end)**
+
+***
       FName = input("enter your first name ").strip().title()
       LName = input("enter your last name ").strip().title()
-
       print("your full name is " , end=(" "))
       print(FName , end=(" "))
       print(LName)
