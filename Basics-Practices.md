@@ -5,7 +5,7 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 
 1. ### Code to ask a user to enter a number and decide whether the number is even or odd with the function
 2. ### Code to get the power of the number like 3²
-3. ### Code to ask a user to enter two numbers, get the total with US format like 1,000
+3. ### Code to ask a user to enter two numbers (800,900), get the total with US format like 1,000
 4. ### Code asks a user of a country and gives you a currency using match 
 5. ### Code get (name, gender, work) of 3 persons using a dictionary
 6. ### Code asks a user to enter a number only and handle a user error with a function
