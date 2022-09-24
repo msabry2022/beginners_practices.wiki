@@ -19,6 +19,15 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 (Grades are : A,B,C,D)
 
 14. ### Code asks a user 2 numbers and compares it (is it equal or not) if it’s not equal it gives you the total of it
+15. ### Do the following steps: 
+               * open vs code.
+               * using terminal create a folder in your computer & name it as student. 
+               * by windows explorer go inside a folder and using note pade create a txt file and name it students.txt.
+               * enter 3 names, each name on a single line and save it.
+               * on vs code create a python file and name it students.py
+               * make a code that create an empty list , read data from file and append data in the list , print data from a list
+
+16. ### make a code that create an empty list , ask a user to enter a name each time a code is run. append these data to a txt file you created in Q15
 
 
 
