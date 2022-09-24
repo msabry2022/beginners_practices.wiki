@@ -98,3 +98,24 @@
       main()
 
 ***
+## Q7:
+**Imagine you flip a coin & write a Code to get king or text randomly**
+
+***
+      import random
+      coin = random.choice(["king" , "text"])
+      print(coin)
+
+***
+## Q8:
+**Imagine you have 4 cards (A, King, Queen, Jack). Write a code to random order the cards**
+
+***
+      import random
+      cards=["A" , "King" , "Queen" , "Jack"]
+
+      random.shuffle(cards)
+      for card in cards:
+          print(card)
+
+***
