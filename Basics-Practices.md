@@ -30,7 +30,7 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 
 16. ### make a code that create an empty list , ask a user to enter a name each time a code is run. append these data to a txt file you created in Q15
 17. ### in the same folder you create in Q15 create a csv file named students.csv, create a 2 python files the make :
-           * code 1 : ask a user to enter name of his friends and the area of their homes (each time you run a code- 4 times) 
-           and save a user inputs in the csv file (using csv library)
+           * code 1 : ask a user to enter name of his friends and the area of their homes 
+             (each time you run a code- 4 times) and save a user inputs in the csv file (using csv library)
            * code 2 : read data from csv file and add it to a list named students then sort a data by 
              a student name (using csv library)
