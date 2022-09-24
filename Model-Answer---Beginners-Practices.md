@@ -64,3 +64,37 @@
             print("unknown country")`
 
 ***
+## Q5:
+**Code get (name, gender, work) of 3 persons using a dictionary**
+
+***
+     people = [
+         {"name":"mohamed" , "gender":"male" , "work":"manager"},
+         {"name":"mona" , "gender":"female" , "work":"engineer"},
+         {"name":"ahmed" , "gender":"male" , "work":None}
+         ]
+
+     for person in people:
+         print(person["name"] , person["gender"] , person["work"] , sep=" | ")
+
+***
+## Q6:
+**Code asks a user to enter a number only and handle a user error with a function**
+
+***
+     def main():
+         X=get_int()
+         print(f"x is {X}")
+
+     def get_int():
+         while True:
+             try:
+                 X=int(input("what is x : "))
+             except ValueError:
+                 print("x is not an int")
+             else:
+                 break
+          return X
+      main()
+
+***
