@@ -1,7 +1,8 @@
-# Basic Practices
 (Continous Updating)
 
-I started to learn to program. I began with CS50 Course based on python. I'm very motivated and I feel it's exciting. I'm practicing by writing code 4 days a week. I liked to share it with continuous updating : Answer code included in a file.
+I started to learn to program. I began with CS50 Course based on python. I'm very motivated and I feel it's exciting. I'm practicing by writing code 4 days a week. I liked to share it with continuous updating: Answer code included in a file.
+
+***
 
 1. ### Code to ask a user to enter a number and decide whether the number is even or odd with the function
 2. ### Code to get the power of the number like 3²
