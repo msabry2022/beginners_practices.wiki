@@ -83,18 +83,18 @@
 
 ***
      def main():
-         X=get_int()
-         print(f"x is {X}")
-
-     def get_int():
-         while True:
-             try:
-                 X=int(input("what is x : "))
-             except ValueError:
-                 print("x is not an int")
-             else:
-                 break
-          return X
+         
+         def get_int():
+             while True:
+                 try:
+                     X=int(input("what is x : "))
+                 except ValueError:
+                     print("x is not an int")
+                 else:
+                     break
+              return X
+          X=get_int()
+          print(f"x is {X}")
       main()
 
 ***
