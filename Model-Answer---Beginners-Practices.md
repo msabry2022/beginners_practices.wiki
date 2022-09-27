@@ -140,3 +140,43 @@
       print(LName)
 
 ***
+## Q11:
+**Code to Extract 1st name from 3 names**
+
+***
+      Name = input("what is your name? ").strip().title()
+      FName , MName , LName = Name.split()
+      print("your first name is: " , FName)
+
+***
+## Q12:
+**Code to enter 2 numbers & compare by (greater, smaller, equal) by if statement**
+
+***
+      X=int(input("what is x? : "))
+      Y=int(input("what is Y? : "))
+
+      if X>Y:
+          print("x is greater than y")
+      elif X<Y:
+          print("x is smaller than y")
+      else:
+          print("x is equal to y")
+
+***
+## Q13:
+**Code decides the grades of students depending on the score**
+**(Grades are : A,B,C,D)**
+
+***
+      Score=int(input("what is the score : "))
+      if Score >90:
+          print("Grade is A")
+      elif Score>80:
+          print("Grade is B")
+      elif Score>70:
+          print("Grade is C")
+      else:
+          print("Grade is D")
+
+***
