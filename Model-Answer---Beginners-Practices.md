@@ -210,3 +210,11 @@
 [Answer with a sample download](https://drive.google.com/file/d/1m4TFjKB8M09bcm5S2SbdU-wxl6O77MV5/view?usp=sharing)
 
 ***
+      students=[]
+      with open("students.txt") as file:
+          for lines in file:
+              students.append(lines.rstrip())
+      for student in sorted(students):
+          print(f"{student}")
+
+***
