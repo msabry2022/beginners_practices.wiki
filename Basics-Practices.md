@@ -18,16 +18,22 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 
 5. ### Code get (name, gender, work) of 3 persons using a dictionary
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q5)
+
 6. ### Code asks a user to enter a number only and handle a user error with a function
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q6)
+
 7. ### Imagine you flip a coin & write a Code to get king or text randomly
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q7)
+
 8. ### Imagine you have 4 cards (A, King, Queen, Jack). Write a code to random order the cards 
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q8)
+
 9. ### Imagine you have 200 people and want 10 people to win. Write a code to select a random number from a range of numbers each time you run a program
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q9)
+
 10. ### Code print multiple strings in one line with (end)
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q10)
+
 11. ### Code to Extract 1st name from 3 names
 
 12. ### Code to enter 2 numbers & compare by (greater, smaller, equal) by if statement
