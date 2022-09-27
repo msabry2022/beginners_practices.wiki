@@ -180,3 +180,19 @@
           print("Grade is D")
 
 ***
+## Q14:
+**Code asks a user 2 numbers and compares it (is it equal or not) **
+**if it’s not equal it gives you the total of it**
+
+***
+      X=int(input("what is x? : "))
+      Y=int(input("what is y? : "))
+
+      if X!=Y:
+          print("x is not equal y")
+          Z=X+Y
+          print(f"the sum is: {Z:,}")
+      else:
+          print("x is equal to y")
+
+***
