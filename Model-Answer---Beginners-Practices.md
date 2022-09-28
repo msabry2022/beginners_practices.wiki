@@ -218,3 +218,21 @@
           print(f"{student}")
 
 ***
+## Q16:
+**Create TXT file and save it. , create a code to enter and save 4 names of your friends. , create another code to **
+**create an empty list, read data from a txt file and append the data in the list. print data from a list.**
+
+***
+      name=input("what is the name: ")
+      with open("names.txt","a") as file:
+          file.write(f"{name}\n")
+
+***
+      names=[]
+      with open("names.txt") as file:
+           for lines in file:
+              names.append(lines.rstrip())
+      for name in sorted(names):
+           print(f"{name}")
+
+***
