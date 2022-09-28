@@ -50,7 +50,7 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
                * make a code that create an empty list , read data from file and append data in the list , 
                  print data from a list
 
-16. ### create empty txt file , make a code that enter 4 names on txt file and save it. make another code to create an empty list , read a data from txt file. append these data to a list created
+16. ### Create TXT file and save it. , create a code to enter and save 4 names of your friends. , create another code to create an empty list, read data from a txt file and append the data in the list. print data from a list.
 17. ### in the same folder you create in Q15 create a csv file named students.csv, create a 2 python files the make :
            * code 1 : ask a user to enter name of his friends and the area of their homes 
              (each time you run a code- 4 times) and save a user inputs in the csv file (using csv library)
