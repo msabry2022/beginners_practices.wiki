@@ -56,3 +56,12 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
              (each time you run a code- 4 times) and save a user inputs in the csv file (using csv library)
            * code 2 : read data from csv file and add it to a list named students then sort a data by 
              a student name (using csv library)
+18. ### write a code to create animated Gif from 5 gif files 
+19. ### write a code to Ask a user to enter his email and a code will tell you if the email is valid or not depending on these rules:
+    * **format is user_name@domain.com or user_name@sub-domain.domain.com**
+    * **allow user name to accept letters, numbers, under score, dash**
+    * **don't allow more than 1 @**
+    * **allow only .com .org .net .edu**
+    * **Ignore letter cases (upper or lower)**
+    * **allow subdomain or regular domain**
+
