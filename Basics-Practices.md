@@ -64,4 +64,9 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
     * **allow only .com .org .net .edu**
     * **Ignore letter cases (upper or lower)**
     * **allow subdomain or regular domain**
-
+20. ### creat an empty list and assign a range of numbers from 1 to 11 and get a squares of each number in the range and assign it in a list. print:
+      * a list
+      * minimum number in the list
+      * maximum number in the list
+      * sum of the numbers in the list
+ 
