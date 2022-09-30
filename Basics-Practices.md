@@ -69,6 +69,5 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
       * minimum number in the list
       * maximum number in the list
       * sum of the numbers in the list
-21. ### write a code to ask a user to enter his name. weather a user enter his first name and last name with a space or comma in between. we want a code
-### print last name then first name without comma
+21. ### write a code to ask a user to enter his name. weather a user enter his first name and last name with a space or comma in between. we want a code print last name then first name without comma
 22. ### we ask a user to enter his twitter profile link and we need a code to extract a user name only
