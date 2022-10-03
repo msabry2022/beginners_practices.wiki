@@ -236,3 +236,35 @@
            print(f"{name}")
 
 ***
+## Q17:
+in the same folder you create in Q15 create a csv file named students.csv, create a 2 python files the make :
+      * code 1 : ask a user to enter name of his friends and the area of their homes 
+        (each time you run a code- 4 times) and save a user inputs in the csv file (using csv library)
+      * code 2 : read data from csv file and add it to a list named students then sort a data by 
+        a student name (using csv library)
+
+        [Download Files](https://drive.google.com/file/d/1l9ZEQvoXZxr7PAXKm8UzRbIXAsaiC0nK/view?usp=sharing)
+
+***
+
+      #code 1: 
+      import csv
+      name=input("what's name? : ")
+      house=input("whare's house? : ")
+      with open("students.csv" , "a") as file:
+          writer=csv.DictWriter(file , fieldnames=["name" , "house"])
+          writer.writerow({"house":house , "name":name})
+
+***
+
+      #code 2:
+      import csv
+      students=[]
+      with open ("students.csv") as file:
+          reader=csv.DictReader(file)
+          for row in reader:
+              students.append({"name":row["name"] , "house":row["house"]})
+      for student in sorted(students , key=lambda student:student["name"]):
+          print(f"{student['name']} is in {student['house']}")
+
+***
