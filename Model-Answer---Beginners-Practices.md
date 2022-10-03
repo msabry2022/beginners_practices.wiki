@@ -237,7 +237,7 @@
 
 ***
 ## Q17:
-in the same folder you create in Q15 create a csv file named students.csv, create a 2 python files the make :
+**in the same folder you create in Q15 create a csv file named students.csv, create a 2 python files the make :**
       * code 1 : ask a user to enter name of his friends and the area of their homes 
         (each time you run a code- 4 times) and save a user inputs in the csv file (using csv library)
       * code 2 : read data from csv file and add it to a list named students then sort a data by 
@@ -268,3 +268,22 @@ in the same folder you create in Q15 create a csv file named students.csv, creat
           print(f"{student['name']} is in {student['house']}")
 
 ***
+Q18:
+**write a code to create animated Gif from 5 gif files**
+[Download Files](https://drive.google.com/file/d/19f3zATBsym4hEtyI1-pgc9mQHshBQS3N/view?usp=sharing)
+
+
+***
+      import sys
+      from PIL import Image
+      images=[]
+      for arg in sys.argv[1:]:
+          image=Image.open(arg)
+          images.append(image)
+      X=int(input("no of images: "))
+      images[0].save("giphy.gif" , save_all=True , append_images=[images[X]] , duration=200 , loop=0)
+
+      print("done, open the folder & find giphy.gif file")
+
+***
+
