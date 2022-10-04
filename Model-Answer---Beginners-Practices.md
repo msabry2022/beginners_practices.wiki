@@ -268,7 +268,7 @@
           print(f"{student['name']} is in {student['house']}")
 
 ***
-Q18:
+## Q18:
 **write a code to create animated Gif from 5 gif files**
 [Download Files](https://drive.google.com/file/d/19f3zATBsym4hEtyI1-pgc9mQHshBQS3N/view?usp=sharing)
 
@@ -286,4 +286,21 @@ Q18:
       print("done, open the folder & find giphy.gif file")
 
 ***
+Q19 
+**write a code to Ask a user to enter his email and a code will tell you if the email is valid or not depending on these rules:**
+        * format is [user_name@domain.com or user_name@sub-domain.domain.com
+        * allow user name to accept letters, numbers, underscore, dash
+        * don't allow more than 1 @
+        * allow only .com .org .net .edu
+        * Ignore letter cases (upper or lower)
+        * allow subdomain or regular domain
 
+***
+      import re
+      email=input("what is your email: ").strip()
+      if re.search(r"^\w+@(\w+\-.)?\w+\.(edu|com|net|eg)$" , email , re.IGNORECASE):
+          print("valid")
+      else:
+          print("invalid")
+
+***
