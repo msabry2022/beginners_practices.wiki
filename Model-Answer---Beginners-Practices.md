@@ -365,3 +365,11 @@ Q19
 **we ask a user to enter his twitter profile link and we need a code to extract a user name only**
 
 ***
+      import re
+      url=input("URL: ").strip()
+      matches=re.search(r"^(www\.)?twitter\.com/(.+)$" , url , re.IGNORECASE)
+
+      if matches:
+          print(f"username: ",matches.group(2))
+
+***
