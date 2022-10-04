@@ -313,13 +313,17 @@ Q19
 ## Q20 : 
 **Create an empty list and assign a range of numbers from 1 to 20 and get a squares of each number in the range and assign it in a list. print**:
 
-      * a list
+      * print a list
+
+      * print the power numbers of a list
 
       * minimum number in the list
 
       * maximum number in the list
 
       * sum of the numbers in the list
+
+      * use range function to print the odd numbers pf a list
 
 ***
       print("the list is :\n")
