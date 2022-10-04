@@ -348,3 +348,20 @@ Q19
       print(f"the odd list is {squares}")
 
 ***
+## Q21:
+**write a code to ask a user to enter his name. if a user enter his first name and last name** 
+**with a comma in between. we want a code print last name then first name without comma**
+
+***
+      import re
+      name=input("what's your name: ").strip()
+      matches=re.search(r"^(\w+),?(\w+)$" , name)
+      if matches:
+          name=matches.group(2) + " " + matches.group(1)
+      print(f"hello {name}")
+
+***
+Q22:
+we ask a user to enter his twitter profile link and we need a code to extract a user name only
+
+***
