@@ -361,7 +361,7 @@ Q19
       print(f"hello {name}")
 
 ***
-Q22:
-we ask a user to enter his twitter profile link and we need a code to extract a user name only
+## Q22:
+**we ask a user to enter his twitter profile link and we need a code to extract a user name only**
 
 ***
