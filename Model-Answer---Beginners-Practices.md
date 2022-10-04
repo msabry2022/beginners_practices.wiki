@@ -310,3 +310,37 @@ Q19
           print("invalid")
 
 ***
+## Q20 : 
+**Create an empty list and assign a range of numbers from 1 to 11 and get a squares of each number in the range and assign it in a list. print**:
+
+      * a list
+
+      * minimum number in the list
+
+      * maximum number in the list
+
+      * sum of the numbers in the list
+
+***
+      print("the list is :\n")
+      #use for loop to print 1-20
+      squares=[]
+      for squares in range(1,21):
+          print(squares)
+
+      """use comprehension list to print the power of the list
+      then print sum the numbers in the list, minimum number,
+      maximum number
+      """
+      squares=[pow(value,2) for value in range(1,21)]
+      print(f"the power of the list is :\n {squares}")
+      print(f"the sum is {sum(squares)}")
+      print(f"the minimum is {min(squares)}")
+      print(f"the maximum is {max(squares)}")
+
+      """use range function to print a list of odd numbers
+      of the list"""
+      squares=[pow(value,2) for value in range(1,21,2)]
+      print(f"the odd list is {squares}")
+
+***
