@@ -70,15 +70,25 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 18. ### write a code to create animated Gif from 5 gif files 
 19. ### write a code to Ask a user to enter his email and a code will tell you if the email is valid or not depending on these rules:
     * **format is user_name@domain.com or user_name@sub-domain.domain.com**
-    * **allow user name to accept letters, numbers, under score, dash**
+    * **allow user name to accept letters, numbers, underscore, dash**
     * **don't allow more than 1 @**
     * **allow only .com .org .net .edu**
     * **Ignore letter cases (upper or lower)**
     * **allow subdomain or regular domain**
-20. ### creat an empty list and assign a range of numbers from 1 to 11 and get a squares of each number in the range and assign it in a list. print:
-      * a list
+20. ### create an empty list and assign a range of numbers from 1 to 20 and get a square of each number in the range and assign it in a list. print:
+
+      * print a list
+
+      * print the power numbers of a list
+
       * minimum number in the list
+
       * maximum number in the list
+
       * sum of the numbers in the list
+
+      * use the range function to print the odd numbers of a list
+
 21. ### write a code to ask a user to enter his name. weather a user enter his first name and last name with a space or comma in between. we want a code print last name then first name without comma
+
 22. ### we ask a user to enter his twitter profile link and we need a code to extract a user name only
