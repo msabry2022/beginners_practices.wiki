@@ -311,7 +311,7 @@ Q19
 
 ***
 ## Q20 : 
-**Create an empty list and assign a range of numbers from 1 to 11 and get a squares of each number in the range and assign it in a list. print**:
+**Create an empty list and assign a range of numbers from 1 to 20 and get a squares of each number in the range and assign it in a list. print**:
 
       * a list
 
