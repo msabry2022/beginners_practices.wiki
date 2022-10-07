@@ -14,6 +14,7 @@
 
 **[Practices of the Python Pro](https://drive.google.com/file/d/1uSusn_7t8W7q7aJ9VGs2GQTfOuelwncy/view?usp=sharing)**
 
+**[Python Cookbook_ Recipes for Mastering Python 3](https://drive.google.com/file/d/1afwnHgLxAOWCevFij_Jib5HvcppkISZ6/view?usp=sharing)**
 
 
 ***
@@ -30,6 +31,7 @@
 
 **[Laura Cassell, Alan Gauld - Python Projects](https://drive.google.com/file/d/1yl5HVa8Zg5M0UQRIt6iyyghdid03AzTm/view?usp=sharing)**
 
+**[Python Bookcamp Exercises and Projects](https://drive.google.com/file/d/1y44ASqeBGnDbTbeVKuINOuIZ5k53ZWM9/view?usp=sharing)**
 
 ***
 ## Excel Files
@@ -50,6 +52,7 @@
 
 **[learn web development python hands](https://drive.google.com/file/d/1RoaLgWue6bybE7xPRF2QvP1l8d6RdntH/view?usp=sharing)**
 
+**[Web Scraping with Python, 2nd Edition](https://drive.google.com/file/d/1KqBW0KGvgsUJj0euLTmjynz8q4Pkg74l/view?usp=sharing)**
 
 
 ***
