@@ -60,8 +60,20 @@
 ## GUI
 
 
+***
+
 ## DATABASE
 
+***
+**[PostgreSQL.Query.Optimizatio](https://drive.google.com/file/d/1A0YWaHmRSfP0dE0tn8ohhIv3rDPXqmsn/view?usp=sharing)**
+
+**[MySQL for Python](https://drive.google.com/file/d/1g8vuFAi15GdtzOzDS04AKqtIZyWDvQEf/view?usp=sharing)**
+
+**[PostgreSQL 13 Cookbook](https://drive.google.com/file/d/1KTOoOwHu63y4Ao-ap9Zw_Lu3L2RDEnVs/view?usp=sharing)**
+
+**[PostgreSQL Developers Guide](https://drive.google.com/file/d/1riDG8oeBl99doDjOabIoVdSxNLd2aVqQ/view?usp=sharing)**
+
+**[PostgreSQL Administration Cookbook](https://drive.google.com/file/d/1KZGiKyEFfCEUqUDPVN9KZi8-k_RS1Qj8/view?usp=sharing)**
 
 ***
 
