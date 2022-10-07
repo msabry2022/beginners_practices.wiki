@@ -50,5 +50,10 @@
 ## DATABASE
 
 
+***
+
 ## ERP
 
+
+***
+**[Holger Brunn - Odoo 14 Development Cookbook](https://drive.google.com/file/d/10_pA3Uo8wqByLmhBucZmZaLLBTWAkiWs/view?usp=sharing)**
