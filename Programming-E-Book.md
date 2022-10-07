@@ -59,6 +59,12 @@
 
 ## GUI
 
+***
+**[GUI Applications with PyQT](https://drive.google.com/file/d/1qqaBEy9sDRpgxZwy0D5IHkzB7QifNW5z/view?usp=sharing)**
+
+**[Python and Tkinter Programming](https://drive.google.com/file/d/1WealJ57ORPslh_85EoM9WP6d61zhjLV-/view?usp=sharing)**
+
+**[Tkinter GUI Application Development HOTSHOT](https://drive.google.com/file/d/1nQoDWVax7PdeishR-SIE4ogjb7t9zmbg/view?usp=sharing)**
 
 ***
 
@@ -74,6 +80,8 @@
 **[PostgreSQL Developers Guide](https://drive.google.com/file/d/1riDG8oeBl99doDjOabIoVdSxNLd2aVqQ/view?usp=sharing)**
 
 **[PostgreSQL Administration Cookbook](https://drive.google.com/file/d/1KZGiKyEFfCEUqUDPVN9KZi8-k_RS1Qj8/view?usp=sharing)**
+
+**[PostgreSQL Programmers Guide](https://drive.google.com/file/d/1NTESWjlMlx_bX2HnZYHt6WqMblRHsjPg/view?usp=sharing)**
 
 ***
 
