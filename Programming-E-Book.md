@@ -24,6 +24,10 @@
 
 **[Daniel Furtado, Python Programming Blueprints](https://drive.google.com/file/d/1-E287DL_1hhgCCa_ifuBhcp3aUnts5Y8/view?usp=sharing)**
 
+**[Jacob Beningo - MicroPython Projects guide](https://drive.google.com/file/d/1LgoHbAEbQ-fVdQGK5jm70bcX1MvV8iWR/view?usp=sharing)**
+
+**[Laura Cassell, Alan Gauld - Python Projects](https://drive.google.com/file/d/1yl5HVa8Zg5M0UQRIt6iyyghdid03AzTm/view?usp=sharing)**
+
 
 ***
 ## Excel Files
@@ -40,6 +44,9 @@
 
 ***
 **[Flask Web Development_ Developing Web Application with Python](https://drive.google.com/file/d/1Ixc51wnvrRm8qVhnAmlq_JlvVCoKrDts/view?usp=sharing)**
+
+**[learn web development python hands](https://drive.google.com/file/d/1RoaLgWue6bybE7xPRF2QvP1l8d6RdntH/view?usp=sharing)**
+
 
 
 ***
