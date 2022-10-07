@@ -10,6 +10,8 @@
 
 **[Code Complete 2nd Edition](https://drive.google.com/file/d/18gRw46j3mBY1T9Ox_ij5Rd_kFfaLlzrb/view?usp=sharing)**
 
+**[Eric Matthes - Python Crash Course_ A Hands-On, Projects](https://drive.google.com/file/d/12UOG207uRgOvJnoikSVpULJxrTzjZSpG/view?usp=sharing)**
+
 
 
 ***
@@ -21,6 +23,16 @@
 **[Big Book Small Python Projects](https://drive.google.com/file/d/15oo7VSz9oR2Ya1xD1n1Byu6ZdHOmskKn/view?usp=sharing)**
 
 **[Daniel Furtado, Python Programming Blueprints](https://drive.google.com/file/d/1-E287DL_1hhgCCa_ifuBhcp3aUnts5Y8/view?usp=sharing)**
+
+
+***
+## Excel Files
+
+***
+**[Clinton W. Brownley - Working with Excel files in Python](https://drive.google.com/file/d/1-yksDLdsUR6HA44Ao596qW5Dp7ywnjMz/view?usp=sharing)**
+
+**[Felix Zumstein - Python for Excel - Automation & Data Analysis](https://drive.google.com/file/d/1gnctzVutoY-RkaJVMcGM2IaU9rR41klU/view?usp=sharing)**
+
 
 
 ***
