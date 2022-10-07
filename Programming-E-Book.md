@@ -12,6 +12,8 @@
 
 **[Eric Matthes - Python Crash Course_ A Hands-On, Projects](https://drive.google.com/file/d/12UOG207uRgOvJnoikSVpULJxrTzjZSpG/view?usp=sharing)**
 
+**[Practices of the Python Pro](https://drive.google.com/file/d/1uSusn_7t8W7q7aJ9VGs2GQTfOuelwncy/view?usp=sharing)**
+
 
 
 ***
@@ -37,6 +39,7 @@
 
 **[Felix Zumstein - Python for Excel - Automation & Data Analysis](https://drive.google.com/file/d/1gnctzVutoY-RkaJVMcGM2IaU9rR41klU/view?usp=sharing)**
 
+**[pyexcel](https://drive.google.com/file/d/1pIwJcWRjS4wpMg-uL4tb2iy7GP6qF9QT/view?usp=sharing)**
 
 
 ***
