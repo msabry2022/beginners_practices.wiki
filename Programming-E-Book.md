@@ -6,10 +6,21 @@
 ***
 
 **[Automate the boring stuff with python _ practical](https://drive.google.com/file/d/1fqCJP4ov7ISrbrP942kJo4TkGOVpHFCF/view?usp=sharing)**
+**[Clean Python](https://drive.google.com/file/d/1Y_RwQK8oLrXJ_e_Lu4Mm-aCFMwSR_SqZ/view?usp=sharing)**
+**[Code Complete 2nd Edition](https://drive.google.com/file/d/18gRw46j3mBY1T9Ox_ij5Rd_kFfaLlzrb/view?usp=sharing)**
 
+
+***
 
 ## Projects
 
+***
+
+**[Big Book Small Python Projects](https://drive.google.com/file/d/15oo7VSz9oR2Ya1xD1n1Byu6ZdHOmskKn/view?usp=sharing)**
+**[Daniel Furtado, Python Programming Blueprints](https://drive.google.com/file/d/1-E287DL_1hhgCCa_ifuBhcp3aUnts5Y8/view?usp=sharing)**
+
+
+***
 
 ## GUI
 
