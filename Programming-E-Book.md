@@ -36,6 +36,13 @@
 
 
 ***
+## WEB
+
+***
+**[Flask Web Development_ Developing Web Application with Python](https://drive.google.com/file/d/1Ixc51wnvrRm8qVhnAmlq_JlvVCoKrDts/view?usp=sharing)**
+
+
+***
 
 ## GUI
 
