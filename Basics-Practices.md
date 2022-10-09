@@ -124,6 +124,5 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
     * print number of skills after addition
 
 
-25. ### using OOP write a code that ask a user to enter (first name, middle name, last name, gender, status(single or married).
-### print full name with prefix by check a user status if male a program tell him MR , female single : Miss , female married : MRS 
+25. ### using OOP write a code that ask a user to enter (first name, middle name, last name, gender, status(single or married),print full name with prefix by check a user status if male a program tell him MR , female single : Miss , female married : MRS 
 
