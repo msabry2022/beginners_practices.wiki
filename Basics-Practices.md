@@ -92,3 +92,9 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 21. ### write a code to ask a user to enter his name. weather a user enter his first name and last name with a space or comma in between. we want a code print last name then first name without comma
 
 22. ### we ask a user to enter his twitter profile link and we need a code to extract a user name only
+23. ### Make a list of five or more usernames, including the name 'admin'. Imagine you are writing code that will print a greeting to each user after they log in to a website. with these details:
+      * If the username is 'admin', print a special greeting, such as Hello admin
+      * Otherwise, print a generic greeting, such as Hello Jaden, thank you for logging in again.
+      * Add an if test to make sure the list of users is not empty:
+            - If the list is empty, print the message We need to find some users!
+            - Remove all of the usernames from your list, and make sure the correct message is printed.
