@@ -286,7 +286,7 @@
       print("done, open the folder & find giphy.gif file")
 
 ***
-Q19 
+## Q19: 
 **write a code to Ask a user to enter his email and a code will tell you if the email is valid or not depending on these rules:**
 
         * format is user_name@domain.com or user_name@sub-domain.domain.com
