@@ -69,6 +69,7 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q17)
 
 18. ### write a code to create animated Gif from 5 gif files 
+
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q18)
 
 19. ### write a code to Ask a user to enter his email and a code will tell you if the email is valid or not depending on these rules:
@@ -78,6 +79,7 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
     * **allow only .com .org .net .edu**
     * **Ignore letter cases (upper or lower)**
     * **allow subdomain or regular domain**
+
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q19)
 
 20. ### create an empty list and assign a range of numbers from 1 to 20 and get a square of each number in the range and assign it in a list. print:
@@ -94,12 +96,23 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 
       * use the range function to print the odd numbers of a list
 
+[Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q20-)
+
+
 21. ### write a code to ask a user to enter his name. weather a user enter his first name and last name with a space or comma in between. we want a code print last name then first name without comma
 
+[Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q21)
+
 22. ### we ask a user to enter his twitter profile link and we need a code to extract a user name only
+
+[Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q22)
+
 23. ### Make a list of five or more usernames, including the name 'admin'. Imagine you are writing code that will print a greeting to each user after they log in to a website. with these details:
       * If the username is 'admin', print a special greeting, such as Hello admin
       * Otherwise, print a generic greeting, such as Hello Jaden, thank you for logging in again.
       * Add an if test to make sure the list of users is not empty:
             - If the list is empty, print the message We need to find some users!
             - Remove all of the usernames from your list, and make sure the correct message is printed.
+
+[Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q23)
+
