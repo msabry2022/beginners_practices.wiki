@@ -116,7 +116,7 @@ I started to learn to program. I began with CS50 Course based on python. I'm ver
 
 [Answer](https://github.com/msabry2022/beginners_practices/wiki/Model-Answer---Beginners-Practices#q23)
 
-24. ### using oob write a code that store 3 skills on a list (html,CSS,python). and make : 
+24. ### using OOP write a code that store 3 skills on a list (html,CSS,python). and make : 
     * print all skills
     * print number of skills
     * Add another 2 skills (PHP, MySQL)
