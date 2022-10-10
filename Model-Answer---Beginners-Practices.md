@@ -439,3 +439,32 @@
 ***
 ## Q25:
 **using OOP write a code that ask a user to enter (first name, middle name, last name, gender, status(single or married),print full name with prefix by check a user status if male a program tell him MR , female single : Miss , female married : MRS**
+
+
+***
+      class Members:
+          def __init__ (self, first_name, middle_name, last_name, gender, status):
+              self.fname=first_name
+              self.mname=middle_name
+              self.lname=last_name
+              self.gender=gender
+              self.status=status
+
+          def full_name(self):
+               return f"{self.fname} {self.mname} {self.lname}"
+
+          def name_with_title(self):
+              if self.gender=="male":
+                  return f"hello, MR. {Member_one.full_name()}"
+              else:
+                   if self.status=="single":
+                      return f"hello, Miss {Member_one.full_name()}"
+                   else:
+                      return f"hello, MRS. {Member_one.full_name()}"
+
+      Member_one=Members(input("what is your first name : ") , input("what is your middle name : ") ,
+      input("what is your last name : ") , input("what is your gender : ") , input("what is your status : "))
+
+      print(f"{Member_one.name_with_title()}")
+
+***
