@@ -412,3 +412,30 @@
          print("we are waiting to add some users")
 
 ***
+## Q24:
+**using OOP write a code that store 3 skills on a list (html,CSS,python). and make** :
+      * print all skills
+      * print number of skills
+      * Add another 2 skills (PHP, MySQL)
+      * print all skills after addition
+      * print number of skills after addition
+
+***
+      class skills:
+          def __init__(self):
+              self.skills=["Html" , "Css" , "Python"]
+          def __str__(self):
+              return f"{self.skills}"
+          def __len__(self):
+              return len(self.skills)
+      profile=skills()
+      print(f"my current skills are : {profile}")
+      print(f"number of current skills : {len(profile)}")
+      profile.skills.append("php")
+      profile.skills.append("mysql")
+      print(f"after updates skills are : {profile}")
+      print(f"number of updated skills : {len(profile)}")
+
+***
+## Q25:
+**using OOP write a code that ask a user to enter (first name, middle name, last name, gender, status(single or married),print full name with prefix by check a user status if male a program tell him MR , female single : Miss , female married : MRS**
