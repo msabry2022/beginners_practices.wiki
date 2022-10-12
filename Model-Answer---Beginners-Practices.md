@@ -468,3 +468,27 @@
       print(f"{Member_one.name_with_title()}")
 
 ***
+## Q26:
+create a list containing 5 usernames including "Admin" and ask a user to login with his username. a program check if a list of username is empty or not. if empty , say "this user is not available, we are waiting to add some users". check if a user enter an available username or not. if a username is admin , say "you logged in. hello, Admin". if other user logged in say"welcome username" . if a user name is not in the list , say "wrong user name".
+
+
+***
+      username=["admin" , "ahmed" , "mohamed" , "hany" , "shrin"]
+      login=input("what is your user name : ")
+
+      if len(username)>=1:
+          if login in username:
+              print("you are logged in")
+              if login == "admin":
+                  print("hello Admin")
+              else:
+                  print(f"welcome {login}".title())
+          else:
+              print("wrong user name")
+
+      else:
+          print("this user is not available")
+          print("we are waiting to add some users")
+
+
+***
