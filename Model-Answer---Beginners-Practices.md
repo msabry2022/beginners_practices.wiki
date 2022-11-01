@@ -495,8 +495,9 @@ create a list containing 5 usernames including "Admin" and ask a user to login w
 ## Q27:
 **A Cinema charges different ticket prices depending on a person age as follow:**
 * under 4 years : the ticket is free
-* between 4 and 12 years : the ticket price is 0
-* over 12 years : the ticket price is 5
+* between 4 and 12 years : the ticket price is $10
+* over 12 years : the ticket price is $15
+
 **write a loop inwhich asking a user to enter their ages until a user enter 'quit' word**
 **and take in consideration any other entries**
 
