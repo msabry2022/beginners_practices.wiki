@@ -503,18 +503,24 @@ create a list containing 5 usernames including "Admin" and ask a user to login w
 
 
 ***
-
+     
      active = True
+     # create loop to ask a user enter age
      while active == True:
          age = (input("what is your age: "))
 
+         # check if age variable contains letters
          if age.isalpha()==True:
+
+             # check if user type Quit or other word
              if age == 'quit':
                  print("Quit")
                  active=False
                  quit()
              else:
                  print("unsupported value, try again")
+         
+         # check if a user type numbers and convert it to int
          else:
              if int(age)<4:
                  print("your ticket is free")
