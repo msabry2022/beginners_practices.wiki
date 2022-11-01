@@ -492,3 +492,34 @@ create a list containing 5 usernames including "Admin" and ask a user to login w
 
 
 ***
+## Q27:
+**A Cinema charges different ticket prices depending on a person age as follow:**
+* under 4 years : the ticket is free
+* between 4 and 12 years : the ticket price is 0
+* over 12 years : the ticket price is 5
+**write a loop inwhich asking a user to enter their ages until a user enter 'quit' word**
+**and take in consideration any other entries**
+
+
+***
+
+     active = True
+     while active == True:
+         age = (input("what is your age: "))
+
+         if age.isalpha()==True:
+             if age == 'quit':
+                 print("Quit")
+                 active=False
+                 quit()
+             else:
+                 print("unsupported value, try again")
+         else:
+             if int(age)<4:
+                 print("your ticket is free")
+             elif int(age)<13:
+                 print("your ticket price is : $10")
+             elif int(age)>12:
+                 print("your ticket price is : $15")
+
+***
