@@ -530,3 +530,36 @@ create a list containing 5 usernames including "Admin" and ask a user to login w
                  print("your ticket price is : $15")
 
 ***
+## Q28:
+**Make a list called sandwich_orders and fill it with the names of various sandwiches. **
+**Then make an empty list called finished_sandwiches. Loop through the list of sandwich orders **
+**and print a message for each order, such as I made your tuna sandwich. **
+**As each sandwich is made, move it to the list of finished sandwiches. After all the sandwiches **
+**have been made, print a message listing each sandwich that was made.**
+
+**Using the list sandwich_orders make sure the sandwich 'pastrami' appears in the list at least three times. **
+**Add code near the beginning of your program to print a message saying the deli has run out of pastrami, **
+**and then use a while loop to remove all occurrences of 'pastrami' from sandwich_orders. Make sure no **
+**pastrami sandwiches end up in finished_sandwiches.**
+
+
+***
+
+     sandwich_orders=["pastrami", "cheese burger", "pastrami", "fahita chicked" , "mashroom and soccage", "pastrami"]
+     finished_sandwiches = []
+
+     print("deli has run out of pastrami")
+     print("-"*40)
+     while "pastrami" in sandwich_orders:
+         sandwich_orders.remove('pastrami')
+     print(f"{sandwich_orders}\n")
+
+     while sandwich_orders:
+         current_orders = sandwich_orders.pop()
+         print(f"finished sandwich {current_orders}")
+         finished_sandwiches.append(current_orders)
+     for sandwishes in finished_sandwiches:
+         print(f"delivered sandwich is {sandwishes}")
+
+
+***
