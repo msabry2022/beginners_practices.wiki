@@ -572,3 +572,27 @@ create a list containing 5 usernames including "Admin" and ask a user to login w
 
 
 ***
+## Q29:
+Write a function called make_album() that builds a dictionary
+describing a music album. The function should take in an artist name and an
+album title, and it should return a dictionary containing these two pieces of
+information. Use the function to make three dictionaries representing different
+albums. Print each return value to show that the dictionaries are storing the
+album information correctly.
+
+***
+      def makeAlbum(artistName,albumTitle):
+        Album={'Artist Name':artistName , 'Album Title':albumTitle , 'songs no'=None}
+        return Album
+
+     while True:
+        artist = input("what is the artist name ")
+        if artist == 'q':
+           break
+        title = input("what is the title name ")
+        if title == 'q':
+           break
+        album_details=makeAlbum(artist,title)
+        print(album_details)
+
+***
