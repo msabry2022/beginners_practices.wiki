@@ -597,7 +597,7 @@ album information correctly.
 
 ***
 ## Q30:
-**create a dictionary including 5 skills with its progress in percentage. create a function using packing and unpacking to print the 3 skills without **progress and 2 skills with its progress.
+**create a dictionary including 5 skills with its progress in percentage. create a function using packing and unpacking to print the 3 skills without progress and 2 skills with its progress.**
 
 ***
        mySkills={
