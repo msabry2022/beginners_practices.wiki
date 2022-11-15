@@ -596,3 +596,27 @@ album information correctly.
         print(album_details)
 
 ***
+## Q30:
+**create a dictionary including 5 skills with its progress in percentage. create a function using packing and unpacking to print the 3 skills without **progress and 2 skills with its progress.
+
+***
+       mySkills={
+           'Html':"80%",
+           'Css':"70%",
+           'Js':"50%",
+           'python':"50%",
+           'Mysql':"80%"
+      }
+
+      def show_skills(name,*skills,**skillsProgress):
+          print(f"hello {name} \nskills without progress")
+          for skill in skills:
+              print(f"\t- {skill}")
+
+          print("skills with progress is : ")
+          for skillKey , skillValue in skillsProgress.items():
+              print(f"\t- {skillKey} => {skillValue}")
+
+      show_skills("Osama" , "Css" , "Js" , Python = "95%" , Html = "80%" )
+
+***
