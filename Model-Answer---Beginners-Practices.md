@@ -620,3 +620,24 @@ album information correctly.
       show_skills("Osama" , "Css" , "Js" , Python = "95%" , Html = "80%" )
 
 ***
+## Q31:
+**using the recursion function, create a code that removes a repeated letter in each word within a sentence**
+
+***
+      def cleanword(word):
+          # check if a word contains one letter
+          if len(word) == 1:
+              return word
+          # if first letter = second letter
+          # remove the first letter and return the second letter 
+          # to the end of the word
+          if word[0] == word[1]:
+              return cleanword(word[1:])
+
+          # if first letter not = second letter
+          # return first letter + call function for word 
+          # from the second letter to the end
+          return word[0] + cleanword(word[1:])
+
+      print(cleanword("iiii     lloveee   pppythoooonnnnnnnn"))
+***
