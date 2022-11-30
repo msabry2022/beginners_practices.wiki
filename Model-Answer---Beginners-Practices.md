@@ -641,3 +641,20 @@ album information correctly.
 
       print(cleanword("iiii     lloveee   pppythoooonnnnnnnn"))
 ***
+## Q32:
+**write a while loop that ask admin to enter a name of each visitor until he enter a "q" character **
+**and all names must be recorded in a text file called "guest_name.txt" and make sure that each name**
+**appeared in a new line in the file**
+
+***
+      def Addname(name):
+          with open ("guest_name.txt" , 'a') as file_object:
+              file_object.write(f"{name}\n")
+
+      while True:
+          name = input("what is your name : ")
+          if name == 'q':
+              break
+          Addname(name)
+
+***
