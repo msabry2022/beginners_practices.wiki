@@ -658,3 +658,22 @@ album information correctly.
           Addname(name)
 
 ***
+
+## Q33:
+**write a code that print a current GMT time with a time zone and current Cairo time with a timezone **
+**using dateutil library. format the last one like this format **
+**Thu,01 Dec 2022 - 02:15 PM - +0200**
+
+***
+      from datetime import date , timedelta , time , datetime
+      from dateutil import tz
+
+      my_tz = tz.UTC
+      now = datetime.now(tz=my_tz)    # GMT time now 
+      print(now)
+
+      my_tz = tz.gettz("Africa/Cairo")    # Cairo time with timezone
+      now = datetime.now(tz=my_tz)
+      print(now.strftime("%a,%d %b %Y , %H:%M %p - %z"))
+
+***
