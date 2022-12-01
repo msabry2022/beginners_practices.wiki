@@ -677,3 +677,16 @@ album information correctly.
       print(now.strftime("%a,%d %b %Y , %H:%M %p - %z"))
 
 ***
+## Q34 : 
+**write a code that generates all regions available in timezone**
+
+
+***
+      from datetime import date , timedelta , time , datetime
+      from dateutil import tz , zoneinfo
+
+      zonenames = zoneinfo.get_zonefile_instance().zones
+      for region in zonenames:
+          print(region)
+
+***
