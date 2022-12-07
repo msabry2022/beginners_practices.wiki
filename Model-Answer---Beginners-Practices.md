@@ -102,16 +102,16 @@
 **Create a sum calculator, ask a user count of numbers will be calculated and each number then print a sum & average**
 
 ***
-count = 0
-times=int(input("how many numbers for sum: "))
-sum=0
-while count<times:
-    number = float(input("what is the number: "))
-    sum=sum+number
-    count+=1
-else:
-    print(f"the total is {sum:,}")
-    print(f"the average is {sum/times}")
+      count = 0
+      times=int(input("how many numbers for sum: "))
+      sum=0
+      while count<times:
+          number = float(input("what is the number: "))
+          sum=sum+number
+          count+=1
+      else:
+          print(f"the total is {sum:,}")
+          print(f"the average is {sum/times}")
 
 ***
 
