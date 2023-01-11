@@ -778,3 +778,25 @@ Count these lines and extract the floating point values from each of the lines a
 You can download the sample data at **[http://www.py4e.com/code3/mbox-short.txt](http://www.py4e.com/code3/mbox-short.txt)** when you are testing below enter mbox-short.txt as the file name.
 
 ***
+      # lecture 2 assignment 2 (7.2)
+      fname = input("Enter file name: ")
+      fh = open(fname)            # file name : mbox-short.txt
+      count = 0
+      newnum=[]
+      for line in fh:
+          if not line.startswith("X-DSPAM-Confidence:"):
+              continue
+
+          fl=line.find('0')
+          num=line[fl:]
+          num=float(num)
+          newnum.append(num)
+          count = count+1
+      total=0
+      for i in range(len(newnum)):
+          total += newnum[I]
+      listavg= total/len(newnum)
+      print(f"Average spam confidence: {listavg}")
+      print(f"no of lines : {count}")
+
+***
