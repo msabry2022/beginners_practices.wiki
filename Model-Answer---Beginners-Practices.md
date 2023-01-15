@@ -800,3 +800,17 @@ You can download the sample data at **[http://www.py4e.com/code3/mbox-short.txt]
       print(f"no of lines : {count}")
 
 ***
+## Q39:
+**Open the file romeo.txt and read it line by line. For each line, split the line into a list of words using the split() method. The program should build a list of words. For each word on each line check to see if the word is already in the list and if not append it to the list. When the program completes, sort and print the resulting words in python sort() order as shown in the desired output.**
+[link of the file](https://drive.google.com/file/d/1dcZpaConudK_TDBBJFEtnliKndZEW2fx/view?usp=sharing)
+***
+      fname = input("please enter a file name: ")
+      Data = open(fname)
+      org=[]
+      for line in Data:
+          line=line.rstrip()
+          org.append(line.split())
+      flat_list=sorted(set([word for sublist in org for word in sublist]))
+      print(flat_list)
+
+***
