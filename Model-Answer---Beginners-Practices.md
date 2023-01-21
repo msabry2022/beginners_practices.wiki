@@ -832,9 +832,9 @@ You can download the sample data at **[http://www.py4e.com/code3/mbox-short.txt]
       Data = open(fname)
 
       # create 2 empty list
-      # 1st list (org) to store lines contain "from "
+      # 1st list (org) to store lines starting with "from "
       # 2nd list (email) to store second word after "from "
-      # in each line
+      # in each line (full email)
       # create dictionary to store each email and how 
       # many times was repeated
 
