@@ -827,8 +827,17 @@ You can download the sample data at **[http://www.py4e.com/code3/mbox-short.txt]
 **the most prolific committer.**
 
 ***
+      # Ask a user of a file name you want to open
       fname = input("please enter a file name: ")
       Data = open(fname)
+
+      # create 2 empty list
+      # 1st list (org) to store lines contain "from "
+      # 2nd list (email) to store second word after "from "
+      # in each line
+      # create dictionary to store each email and how 
+      # many times was repeated
+
       org=[]
       email=[]
       counts_dict = dict()
@@ -845,6 +854,7 @@ You can download the sample data at **[http://www.py4e.com/code3/mbox-short.txt]
       for item in email:
           counts_dict[item] = counts_dict.get(item,0)+1
 
+      # count the most common email used and time was repeated
       big_count = None
       big_item = None
 
