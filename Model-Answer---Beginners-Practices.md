@@ -817,3 +817,41 @@ You can download the sample data at **[http://www.py4e.com/code3/mbox-short.txt]
       print(flat_list)
 
 ***
+## Q 40:
+**Write a program to read through the mbox-short.txt and figure out who has**
+**sent the greatest number of mail messages. The program looks for 'From ' lines**
+**and takes the second word of those lines as the person who sent the mail. The**
+**program creates a Python dictionary that maps the sender's mail address to a**
+**count of the number of times they appear in the file. After the dictionary is**
+**produced, the program reads through the dictionary using a maximum loop to find**
+**the most prolific committer.**
+
+***
+      fname = input("please enter a file name: ")
+      Data = open(fname)
+      org=[]
+      email=[]
+      counts_dict = dict()
+      count=0
+      for line in Data:
+          line=line.rstrip()
+          if line.startswith('From '):
+             org.append(line.split())
+             email.append(org[count][1])
+             count=count+1
+          else:
+             continue
+
+      for item in email:
+          counts_dict[item] = counts_dict.get(item,0)+1
+
+      big_count = None
+      big_item = None
+
+      for item,count in counts_dict.items():
+          if big_count is None or count > big_count:
+             big_item = item
+             big_count = count
+      print(big_item , big_count)
+
+***
