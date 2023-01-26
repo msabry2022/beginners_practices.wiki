@@ -867,7 +867,9 @@ You can download the sample data at **[http://www.py4e.com/code3/mbox-short.txt]
 ***
 ## Q 41:
 **Write a program to read through the mbox-short.txt and figure out the distribution by hour of the day for each of the messages. You can pull the hour out from the 'From ' line by finding the time and then splitting the string a second time using a colon.**
+
 From stephen.marquard@uct.ac.za Sat Jan  5 09:14:16 2008
+
 **Once you have accumulated the counts for each hour, print out the counts, sorted by hour as shown below.**
 [download data file](https://drive.google.com/file/d/1DNI4OolDEBbr3D8aEhbsz1oemX22TACn/view?usp=sharing)
 
