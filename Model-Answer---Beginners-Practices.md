@@ -865,3 +865,37 @@ You can download the sample data at **[http://www.py4e.com/code3/mbox-short.txt]
       print(big_item , big_count)
 
 ***
+## Q 41:
+**Write a program to read through the mbox-short.txt and figure out the distribution by hour of the day for each of the messages. You can pull the hour out from the 'From ' line by finding the time and then splitting the string a second time using a colon.**
+From stephen.marquard@uct.ac.za Sat Jan  5 09:14:16 2008
+**Once you have accumulated the counts for each hour, print out the counts, sorted by hour as shown below.**
+[download data file](https://drive.google.com/file/d/1DNI4OolDEBbr3D8aEhbsz1oemX22TACn/view?usp=sharing)
+
+***
+      fname = input("please enter a file name: ")
+      Data = open(fname)
+
+      org=[]
+      email=[]
+      counts_dict = dict()
+      count=0
+      for line in Data:
+          line=line.rstrip()
+          if line.startswith('From '):
+             org.append(line.split())
+             email.append(org[count][-2][0:2])
+             count=count+1
+          else:
+             continue
+      hours = list()
+      for item in email:
+          counts_dict[item] = counts_dict.get(item,0)+1
+      for key,val in counts_dict.items():
+          newtup = (key,val)
+          hours.append(newtup)
+      hours = sorted(hours)
+
+      for key,val in hours:
+          print(key , val)
+
+***
