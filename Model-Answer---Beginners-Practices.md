@@ -874,8 +874,16 @@ From stephen.marquard@uct.ac.za Sat Jan  5 09:14:16 2008
 [download data file](https://drive.google.com/file/d/1DNI4OolDEBbr3D8aEhbsz1oemX22TACn/view?usp=sharing)
 
 ***
+      # Ask a user of a file name you want to open
       fname = input("please enter a file name: ")
       Data = open(fname)
+
+      # create 2 empty list
+      # 1st list (org) to store lines starting with "from "
+      # 2nd list (email) to store hour form full time
+      # in each line
+      # create dictionary to store each hour and how 
+      # many times was repeated
 
       org=[]
       email=[]
@@ -889,9 +897,14 @@ From stephen.marquard@uct.ac.za Sat Jan  5 09:14:16 2008
              count=count+1
           else:
              continue
+
+      # create a list for sorting purpose
       hours = list()
       for item in email:
           counts_dict[item] = counts_dict.get(item,0)+1
+
+      # get each hour and repeated times from dictionary
+      # and add it in a tuple
       for key,val in counts_dict.items():
           newtup = (key,val)
           hours.append(newtup)
